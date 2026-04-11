@@ -29,7 +29,7 @@ function App() {
     <nav className="menu menu-horizontal px-1 flex gap-x-3.5">    
         <NavLink to={'/'} className={({isActive})=>isActive?"btn btn-outline btn-success border-2 border-green-500 hover:bg-transparent hover:bg-none text-green-400":"btn btn-ghost"} >Home</NavLink>
         <NavLink to={'/Listed'} className={({isActive})=>isActive?"btn btn-outline btn-success border-2 border-green-500 hover:bg-transparent hover:bg-none text-green-400":"btn btn-ghost"}>Listed Books</NavLink>
-        <NavLink to={'/notfound'} className={({isActive})=>isActive?"btn btn-outline btn-success border-2 border-green-500 hover:bg-transparent hover:bg-none text-green-400":"btn btn-ghost"}>Pages to Read</NavLink>
+        <NavLink to={'/pagetoread'} className={({isActive})=>isActive?"btn btn-outline btn-success border-2 border-green-500 hover:bg-transparent hover:bg-none text-green-400":"btn btn-ghost"}>Pages to Read</NavLink>
     </nav>
   </div>
   <div className="navbar-end ">

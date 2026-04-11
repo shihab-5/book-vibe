@@ -12,6 +12,7 @@ import NotFound from './components/notfound.jsx';
 import Details from './components/Details.jsx';
 import BookProvider from './components/bookContext.jsx';
   import { ToastContainer} from 'react-toastify';
+import Chart from './components/pagetoread.jsx';
 
 
 const router=createBrowserRouter([
@@ -25,6 +26,9 @@ const router=createBrowserRouter([
       {
       path:'/Listed',
       Component:Listed
+      },
+      {path:'/pagetoread',
+      Component:Chart
       },
       {
         path:'/Details/:id',
