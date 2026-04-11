@@ -10,6 +10,9 @@ import Listed from './components/Listed.jsx';
 import Banner from './components/banner.jsx';
 import NotFound from './components/notfound.jsx';
 import Details from './components/Details.jsx';
+import BookProvider from './components/bookContext.jsx';
+  import { ToastContainer} from 'react-toastify';
+
 
 const router=createBrowserRouter([
   {
@@ -39,6 +42,11 @@ const router=createBrowserRouter([
 createRoot(document.getElementById('root')).render(
 
   <StrictMode>
-    <RouterProvider router={router}></RouterProvider>
+   <BookProvider>
+         <RouterProvider router={router}></RouterProvider>
+      <ToastContainer />
+
+   </BookProvider>
+
   </StrictMode>,
 )

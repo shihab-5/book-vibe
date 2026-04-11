@@ -1,13 +1,16 @@
-import React from 'react';
+import React, { useContext } from 'react';
 import { useLoaderData } from 'react-router';
+import {BookContext} from './bookContext';
 
 const Details = () => {
 
     const book=useLoaderData();
-    console.log(book);
+
+    const {handleRead,handleWish}=useContext(BookContext)
+    console.log(handleRead)
     return (
         <div>
-        <div className="hero mt-5  ">
+        <div className="hero mt-5">
   <div className="flex  gap-40">
   <div className='bg-base-300 px-20  rounded-2xl flex items-center justify-center'>
       <img
@@ -35,8 +38,8 @@ const Details = () => {
       <p>year of publishing:{book.yearOfPublishing}</p>
       <p>rating            :{book.rating}</p>
       <div className='flex gap-4'>
-        <button className='btn btn-outline font-bold'>read</button>
-        <button className='btn btn-info text-white font-bold'>wishlist</button>
+        <button onClick={()=>handleRead(book)} className='btn btn-outline font-bold'>read</button>
+        <button  onClick={()=>handleWish(book)} className='btn btn-info text-white font-bold'>wishlist</button>
       </div>
     </div>
   </div>
