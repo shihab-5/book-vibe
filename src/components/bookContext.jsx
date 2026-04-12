@@ -10,6 +10,13 @@ export const BookContext=createContext({});
 
         const [storeBooks,setStore]=useState([]);
         const handleRead=(currentBook)=>{
+
+         const isExist=storeWish.find(book=>book.bookId===currentBook.bookId)
+        
+            if(isExist){
+                toast.error('already exist in the Wish list')
+                return;
+            }
         //   console.log(currentBook)
           const exist=storeBooks.find(book=>book.bookId===currentBook.bookId)
           console.log(exist);
@@ -25,14 +32,16 @@ export const BookContext=createContext({});
         const handleWish=(currentBook)=>{
 
         const isExist=storeBooks.find(book=>book.bookId===currentBook.bookId)
+        
             if(isExist){
                 toast.error('already exist in the read list')
                 return;
             }
         //   console.log(currentBook)
           const exist=storeWish.find(book=>book.bookId===currentBook.bookId)
+        //   const existRead=storeBooks.find(book=>book.bookId===currentBook.bookId)
           console.log(exist);
-        if(exist){
+        if(exist ){
             toast.error('already in the wishlist')
         }
         else {
